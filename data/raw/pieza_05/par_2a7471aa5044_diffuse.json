@@ -1,0 +1,36 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "chatter",
+      "points": [
+        [
+          488.7976543549504,
+          221.70087972246543
+        ],
+        [
+          518.826979938597,
+          195.4252198367747
+        ],
+        [
+          569.9706750732449,
+          176.18768313475115
+        ],
+        [
+          570.9090914977339,
+          225.9237536326657
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_2a7471aa5044_diffuse.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

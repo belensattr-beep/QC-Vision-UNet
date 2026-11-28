@@ -1,0 +1,28 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rayadura",
+      "points": [
+        [
+          415.60117324481206,
+          354.48680378765226
+        ],
+        [
+          422.1700882162348,
+          350.73313808969647
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_bbd52a7e89df_raking.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

@@ -1,0 +1,32 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rebaba",
+      "points": [
+        [
+          155.65982366137206,
+          375.1319651264093
+        ],
+        [
+          164.5747796940171,
+          353.07917915091883
+        ],
+        [
+          155.19061544912753,
+          349.32551345296304
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_2a387360e09d_diffuse.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

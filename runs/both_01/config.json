@@ -1,0 +1,67 @@
+{
+  "root": "data",
+  "output": "runs\\both_01",
+  "mode": "both",
+  "seed": 42,
+  "base": 16,
+  "crop": 256,
+  "batch": 8,
+  "epochs": 100,
+  "patience": 18,
+  "device": "cuda",
+  "sanity": null,
+  "augment": "full",
+  "dilate_scratch": 3,
+  "smooth": 1e-06,
+  "pos_weight_cap": 50,
+  "norm": "auto",
+  "workers": 0,
+  "cache": false,
+  "model": {
+    "in_channels": 2,
+    "base": 16,
+    "group_norm": false
+  },
+  "mean": [
+    0.0968033950678851,
+    0.3219486316283713
+  ],
+  "std": [
+    0.19826903922994918,
+    0.3978612678626182
+  ],
+  "weights": [
+    50.0,
+    50.0,
+    50.0
+  ],
+  "splits": {
+    "train": [
+      "pieza_01",
+      "pieza_02",
+      "pieza_03",
+      "pieza_06",
+      "pieza_07",
+      "pieza_08",
+      "pieza_10",
+      "pieza_11",
+      "pieza_12",
+      "pieza_13",
+      "pieza_17"
+    ],
+    "val": [
+      "pieza_04",
+      "pieza_09",
+      "pieza_15"
+    ],
+    "test": [
+      "pieza_05",
+      "pieza_14",
+      "pieza_16"
+    ]
+  },
+  "resolved_device": "cuda",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "0.5 BCEWithLogits + 0.5 Soft Dice"
+}

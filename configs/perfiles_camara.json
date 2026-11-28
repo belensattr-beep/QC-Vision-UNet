@@ -1,0 +1,22 @@
+{
+  "difusa": {
+    "exposicion": -7,
+    "ganancia": 0,
+    "brillo": 16,
+    "contraste": 60,
+    "saturacion": 0,
+    "nitidez": 3,
+    "gamma": 100,
+    "balance_blanco": 3900 
+  },
+  "rasante": {
+    "exposicion": -2,
+    "ganancia": 0,
+    "brillo": -64,
+    "contraste": 32,
+    "saturacion": 0,
+    "nitidez": 6,
+    "gamma": 80,
+    "balance_blanco": 3900 
+  }
+}

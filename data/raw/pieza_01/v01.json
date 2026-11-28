@@ -1,0 +1,35 @@
+{
+  "pieza": "pieza_01",
+  "vista": "v01",
+  "camara": 2,
+  "dimensiones_hwc": [
+    480,
+    640,
+    3
+  ],
+  "segundos_estabilizacion": 0.6,
+  "captura_confirmada": true,
+  "sha256": {
+    "v01_diffuse.png": "1cfcbdc22e167ee820ee492a24607b47ff555890a82fe406376b2e05f62b2245",
+    "v01_raking.png": "250dcdb5d35126c60767acc0cf057fc03048a6524d79c21f05dca4231bb24d42"
+  },
+  "ajustes_no_verificados": [
+    "autofocus",
+    "auto_exposure"
+  ],
+  "capturas_utc": {
+    "v01_diffuse.png": "2026-11-28T08:38:34.276759+00:00",
+    "v01_raking.png": "2026-11-28T08:38:35.027751+00:00"
+  },
+  "propiedades": {
+    "width": 640.0,
+    "height": 480.0,
+    "autofocus": -1.0,
+    "focus": -1.0,
+    "auto_exposure": 0.0,
+    "exposure": -6.0,
+    "gain": 0.0,
+    "auto_wb": -1.0,
+    "white_balance": -1.0
+  }
+}

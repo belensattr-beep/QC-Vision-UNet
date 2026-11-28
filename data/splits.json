@@ -1,0 +1,25 @@
+{
+  "train": [
+    "pieza_01",
+    "pieza_02",
+    "pieza_03",
+    "pieza_06",
+    "pieza_07",
+    "pieza_08",
+    "pieza_10",
+    "pieza_11",
+    "pieza_12",
+    "pieza_13",
+    "pieza_17"
+  ],
+  "val": [
+    "pieza_04",
+    "pieza_09",
+    "pieza_15"
+  ],
+  "test": [
+    "pieza_05",
+    "pieza_14",
+    "pieza_16"
+  ]
+}

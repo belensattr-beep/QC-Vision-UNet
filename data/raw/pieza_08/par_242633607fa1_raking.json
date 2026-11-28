@@ -1,0 +1,36 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "chatter",
+      "points": [
+        [
+          502.4046925100402,
+          211.37829905308686
+        ],
+        [
+          579.3548393181345,
+          332.90322602440637
+        ],
+        [
+          622.9912030568709,
+          322.58064535502785
+        ],
+        [
+          542.2873905508209,
+          210.43988262859799
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_242633607fa1_raking.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

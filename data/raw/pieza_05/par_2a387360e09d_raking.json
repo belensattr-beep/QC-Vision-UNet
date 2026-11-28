@@ -1,0 +1,54 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rebaba",
+      "points": [
+        [
+          374.78005877954257,
+          462.4046926038819
+        ],
+        [
+          395.89442833054403,
+          391.08504434272146
+        ],
+        [
+          388.38709693463244,
+          435.6598245059468
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rebaba",
+      "points": [
+        [
+          163.63636326952812,
+          407.9765399835226
+        ],
+        [
+          157.0674482981055,
+          404.6920824978113
+        ],
+        [
+          154.7214072368831,
+          391.5542525549659
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_2a387360e09d_raking.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

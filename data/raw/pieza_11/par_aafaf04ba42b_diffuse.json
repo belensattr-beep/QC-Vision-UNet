@@ -1,0 +1,32 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "rayadura",
+      "points": [
+        [
+          281.40762454289177,
+          300.99706759178196
+        ],
+        [
+          265.4545453265796,
+          272.84457485711334
+        ],
+        [
+          258.8856303551569,
+          241.8768328489779
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_aafaf04ba42b_diffuse.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}

@@ -1,0 +1,54 @@
+{
+  "version": "7.11.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "chatter",
+      "points": [
+        [
+          72.14076188185521,
+          347.4486806039851
+        ],
+        [
+          77.30205221654445,
+          284.1055719509808
+        ],
+        [
+          213.84164197968715,
+          285.98240479995866
+        ],
+        [
+          216.65689125315401,
+          352.6099709386744
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "rayadura",
+      "points": [
+        [
+          326.45161291836155,
+          328.6803521142061
+        ],
+        [
+          332.08211146529527,
+          325.8651028407392
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "circle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "par_386b2d9e6987_diffuse.png",
+  "imageData": null,
+  "imageHeight": 480,
+  "imageWidth": 640
+}
